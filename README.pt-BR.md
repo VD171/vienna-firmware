@@ -39,7 +39,7 @@ servem qualquer região na mesma build. Nenhuma identidade de aparelho está con
 | **uma branch por build** (`MMI-<build>`, mesmo padrão do [vienna-kernel-source](https://github.com/VD171/vienna-kernel-source)) | todos os arquivos do pacote na raiz, com os nomes originais, mais `SHA256SUMS`, `MD5SUMS` e o `flashfile.xml` / `servicefile.xml` / `signing-info.txt` da Motorola |
 
 O `modem.img` (112 MB) passa do limite de 100 MB do GitHub, então está guardado como `modem.img.part00` +
-`modem.img.part01`. Junte com `cat`, na ordem; as listas de hash cobrem as partes e o arquivo original.
+`modem.img.part01`. Junte com `cat`, na ordem. As listas de hash cobrem as partes e o arquivo original.
 
 ## Conferir
 

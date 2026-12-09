@@ -39,7 +39,7 @@ region on the same build. No device specific identity is contained in them.
 | **one branch per build** (`MMI-<build>`, same naming as [vienna-kernel-source](https://github.com/VD171/vienna-kernel-source)) | every file of the package at the root, original names, plus `SHA256SUMS`, `MD5SUMS` and Motorola's `flashfile.xml` / `servicefile.xml` / `signing-info.txt` |
 
 `modem.img` (112 MB) is above GitHub's 100 MB limit, so it is stored as `modem.img.part00` + `modem.img.part01`.
-`cat` them back in order; the checksum lists cover the parts and the original file.
+`cat` them back in order. The checksum lists cover the parts and the original file.
 
 ## Verify
 
