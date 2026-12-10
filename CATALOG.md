@@ -175,3 +175,16 @@ The parts are listed in the branch's `SHA256SUMS` / `MD5SUMS` too.
 `super.img` is ~8 GB (31 sparse chunks) and is not redistributed. Its per chunk MD5s are in the
 official [`flashfile.xml`](https://github.com/VD171/vienna-firmware/blob/MMI-W1UIS36H.39-17-8/flashfile.xml), so a full package obtained elsewhere can still be
 verified against Motorola's own manifest.
+
+## Contact
+
+| Channel | Address |
+|---|---|
+| Site | https://vd171.ru |
+| Site | https://vd.priv8.ru |
+| Telegram | [@VD_Priv8](https://t.me/VD_Priv8) |
+| Channel | [@Priv8_VD](https://t.me/Priv8_VD) |
+| Discord | [@VD.Priv8](https://discord.com/users/1296831918989639721) |
+| E-mail | vd.priv8@pm.me |
+| XDA-Developers | [@VD171](https://xdaforums.com/m/vd171.4699873/) |
+| GitHub | [@VD171](https://github.com/VD171) |
